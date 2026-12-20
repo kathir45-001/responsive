@@ -1,0 +1,89 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+#headcontainer{
+    background-color: transparent;
+    padding:30px;
+}
+
+ul,li,h1{
+    display:inline;
+    cursor: pointer;
+}
+
+h1{
+    padding-right:60%;
+}
+
+#content{
+    font-size:40px;
+    margin-top:150px;
+    margin-right:400px;
+    margin-left:150px;
+    margin-bottom: 100px;
+    display: inline-block;
+}
+
+.features {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 25px;
+    overflow-x: auto;
+    width: 100%;
+}
+
+.features span {
+    min-width: 120px;
+    text-align: center;
+}
+
+.featuresitems {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.perfumetype {
+    text-align: center;
+}
+
+#sweet{
+    margin-left: 100px;
+}
+
+#oriental{
+    margin-left: 180px;
+}
+
+#powdery{
+    margin-left: 190px;
+}
+
+#floral{
+    margin-left: 190px;
+    color: black;
+}
+
+h2{
+    text-align: center;
+    margin-top: 20px;
+}
+
+#aboutus{
+    margin: 20px;
+    font-size: larger;
+}
+
+#contact{
+    height: 60px;
+    width: 100%;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding-top:20px;
+    padding-bottom:20px;
+}
